@@ -1,4 +1,4 @@
-Career Desk 2.0.0
+Career Desk 2.0.1
 Third-party components and notices
 
 GSAP from GreenSock, https://gsap.com/standard-license/
