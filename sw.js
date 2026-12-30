@@ -1,6 +1,6 @@
 const prefix = 'career-desk-' + self.registration.scope + '-',
-  cacheName = prefix + '27c411e7cb8f',
-  files = ["./","./icon-192.png","./icon-512.png","./index.html","./jobs.json","./manifest.webmanifest","./mark.svg","./assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","./assets/index-Cs8gowXz.css","./assets/index-Cx3Vjxi3.js","./assets/mammoth.browser-BHLPhwQ0.js","./assets/manrope-latin-wght-normal-DJf-PKTH.woff2","./assets/pdf-TYrZqVzP.js","./assets/pdf.worker.min-BDPki_jR.js","./assets/pdf.worker.min-wgc6bjNh.mjs"]
+  cacheName = prefix + '5c20ee3570f8',
+  files = ["./","./icon-192.png","./icon-512.png","./index.html","./jobs.json","./manifest.webmanifest","./mark.svg","./assets/dist-7W8C9lAi.js","./assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","./assets/index-17MOih_j.js","./assets/index-D6mS4cs2.css","./assets/mammoth.browser-SCS-ea1n.js","./assets/manrope-latin-wght-normal-DJf-PKTH.woff2","./assets/pdf-TYrZqVzP.js","./assets/pdf.worker.min-BDPki_jR.js","./assets/pdf.worker.min-wgc6bjNh.mjs"]
 self.addEventListener('install', (event) =>
   event.waitUntil(
     caches
